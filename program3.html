@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Guessing Game</title>
+    <script src="program3.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #e79ec7;
+           display: flex;
+    flex-direction: column;
+    align-items: center;    
+
+        }
+        body :hover {
+            background-color: white;
+              
+    align-items: center;  
+        }   
+        h1 {
+        text-align: center;
+font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+            color: #da2e76;
+        }
+        p{
+            font-size: 18px;
+            color: #9e2f9a;
+
+        }
+        input {
+            padding: 10px;
+            margin: 10px;
+        }
+        button {
+            padding: 10px 20px;
+            background-color: #b64c9f;
+            color: rgb(231, 216, 216);
+            border: none;
+            cursor: pointer;
+        }
+        button:hover {  
+            background-color: #88136d;
+        }
+        fieldset{
+
+        margin-top:100px;
+    width: 320px;
+    background-color: rgb(233, 247, 248);   
+    padding: 20px;
+    border-radius: 12px;
+    border: none;
+    box-shadow: 0px 8px 20px rgba(130, 82, 82, 0.2);
+
+        }
+        input:focus{
+    border-color: #880c7c;
+    box-shadow: 0 0 5px #ea06a5;
+}
+a{
+   
+           
+            margin-top:90px;
+            padding: 10px 20px;
+            background-color: #b1197c;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+            color: rgb(244, 229, 238);
+            border-radius: 5px;
+}
+
+    </style>
+</head>
+<body>
+    <fieldset>
+
+    
+    <h1>Number Guessing Game</h1>
+    <p>Guess a number between 1 and 100:</p>
+    <input type="number" id="guessInput" min="1" max="100">
+    <button onclick="checkGuess()">Submit Guess</button>
+    <p id="message"></p>
+
+   </fieldset>
+   <br>
+   <br>
+   <br>
+     <div class="program-links">
+        <a href="program1.html">Program 1</a>
+        <a href="program2.html">Program 2</a>
+        <a href="program3.html">Program 3</a>
+    </div>
+   
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Calculator</title>
+    <script src="program2.js"></script>
+    <style>
+        body{
+    font-family: Arial, Helvetica, sans-serif;
+border-radius: 20px;
+    background :linear-gradient(to bottom, rgb(228, 208, 137), rgb(248, 193, 83)    );
+    display: flex;
+    flex-direction: column;
+    align-items: center;    
+        }
+        h1{
+    text-align: center;
+    color: #a76810;
+    background-color: #fefff9;
+    border-radius: 15px;
+    padding: 20px;
+    width: 100%;        
+    margin-bottom: 5px;
+        }
+        h2{
+    text-align: center;
+    color: #81350d;  
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-bottom: 20px;               
+        }
+        button{
+    width: 95%;
+    margin-left: 10px;
+    padding: 10px;  
+    background-color: #b36b44;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 15px;
+
+        }
+        input{
+
+    width: 99%;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 6px;
+    border: 2px solid #cedae1;
+    outline: none;
+            
+
+        }
+        ::placeholder{
+    color: #732f2f;
+    opacity: 1;
+            
+        }
+        label{
+    font-weight: bold;
+    color: #534304;
+            
+        }
+        fieldset{
+    width: 500px;
+    background-color: rgb(255, 248, 230);   
+    padding: 20px;
+    border-radius: 12px;
+    border: none;
+    box-shadow: 0px 8px 20px rgba(130, 82 , 82, 0.2);
+
+        }
+    </style>
+</head>
+<body>
+    <h1>Shopping Calculator</h1>
+    <h2>Calculate Total Cost Including Tax</h2>
+    <fieldset>
+        <label for="itemPrice">Item Price ($):</label>
+        <input type="number" id="itemPrice" placeholder="Enter item price">
+
+        <label for="quantity">Quantity:</label>
+        <input type="number" id="quantity" placeholder="Enter quantity">
+
+        <label for="taxRate">Tax Rate (%):</label>
+        <input type="number" id="taxRate" placeholder="Enter tax rate">
+
+        <button onclick="calculateTotal()">Calculate Total</button>
+
+        <h3 id="result"></h3>
+    </fieldset>
+    <footer>
+         <div class="program-links">
+        <a href="program1.html">Program 1</a>
+        <a href="program2.html">Program 2</a>
+        <a href="program3.html">Program 3</a>
+    </div>
+    </footer>
+</body>
+</html>
